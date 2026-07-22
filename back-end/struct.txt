@@ -1,0 +1,42 @@
+backend
+|___src
+|   |___config
+|   |   |___database.js
+|   |   |___jwt.js
+|   |
+|   |___controllers
+|   |   |___auth/
+|   |   |___users/
+|   |   |___clients/
+|   |   |___categories/
+|   |   |___products/
+|   |
+|   |___middlewares
+|   |   |___auth.middleware.js
+|   |   |___error.middleware.js
+|   |
+|   |___models
+|   |   |___User.models.js
+|   |   |___Client.model.js
+|   |   |___Category.model.js
+|   |   |___Product.model.js
+|   |
+|   |___routes
+|   |   |___auth.route.js
+|   |   |___users.route.js
+|   |   |___clients.route.js
+|   |   |___categories.route.js
+|   |   |___products.route.js
+|   |
+|   |___services
+|   |   |___auth/
+|   |   |___users/
+|   |   |___clients/
+|   |   |___categories/
+|   |   |___products
+|
+|
+|      
+|___app.js   
+|___.env
+|___.gitignore
